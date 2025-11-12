@@ -1,0 +1,98 @@
+// les nombre positive négatife et null
+#include <stdio.h>
+
+int main() {
+    // Write C code here
+    int x,po=0,né=0,null;
+    
+    printf("Ecrire le nombre des nombre que tu veut le ecrire :");
+    scanf("%d",&x);
+
+    int list[x];
+    
+    for(int i=0;i<x;i++){
+        printf("ecrire le nombre %d ==>",i);
+        scanf("%d",&list[i]);
+    }
+    
+    for(int a=0;a<x;a++){
+        if(list[a]>0){
+            po++;
+        }else if(list[a]<0){
+            né++;
+        }else{
+            null++;
+        }
+    }
+            printf("le nombre des nombre positife est :%d\n",po);
+            printf("le nombre des nombre négative est :%d\n",né);
+            printf("le nombre des nombre null est :%d",null);
+    
+    return 0;
+}
+==========================================================================
+// la multiplication du deux list dans un autre list 
+#include <stdio.h>
+
+int main() {
+    // Write C code here
+    int x;
+    
+    printf("Ecrire le nombre des element d'une list :");
+    scanf("%d",&x);
+    
+    int list1[x];
+    int list2[x];
+    int list3[x];
+    
+    for(int i=0;i<x;i++){
+    printf("ecrire les nombre du premier list :");
+    scanf("%d",&list1[i]);
+    }
+    
+    for(int i=0;i<x;i++){
+    printf("ecrire les nombre du deuxieme list :");
+    scanf("%d",&list2[i]);
+    }
+   
+    for(int i=0;i<x;i++){
+    list3[i]=list1[i]*list2[i];
+    printf("%d*%d=%d\n",list1[i],list2[i],list3[i]);
+    }
+
+
+
+    return 0;
+}
+==========================================================================
+// +1 pour tout les nombre des list
+#include <stdio.h>
+
+int main() {
+   
+    int x;
+    
+    printf("Ecrire le nombre des nombre que tu veut le ecrire :");
+    scanf("%d",&x);
+
+    int list[x];
+    
+    for(int i=0;i<x;i++){
+        printf("%d\n",list[i]);
+    }
+    
+    for(int i=0;i<x;i++){
+        printf("ecrire le nombre %d ==>",i);
+        scanf("%d",&list[i]);
+    }
+    
+    for(int i=0;i<x;i++){
+        list[i]=list[i]+1;
+    }
+    
+      for(int i=0;i<x;i++){
+        printf("%d\n",list[i]);
+    }
+
+    return 0;
+}
